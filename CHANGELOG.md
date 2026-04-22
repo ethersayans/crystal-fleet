@@ -4,3 +4,4 @@
 - 2026-04-17: wire up wallet connect
 - 2026-04-21: add CI workflow
 - 2026-04-22: update contract compiler
+- 2026-04-22: update license headers
