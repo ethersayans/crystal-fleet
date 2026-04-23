@@ -6,3 +6,4 @@
 - 2026-04-22: update contract compiler
 - 2026-04-22: update license headers
 - 2026-04-22: update license headers
+- 2026-04-23: fix royalty calculation
