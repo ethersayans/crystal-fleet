@@ -8,3 +8,4 @@
 - 2026-04-22: update license headers
 - 2026-04-23: fix royalty calculation
 - 2026-04-25: optimize tokenURI loop
+- 2026-04-26: tweak gas limits in config
