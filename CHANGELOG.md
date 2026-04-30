@@ -10,3 +10,4 @@
 - 2026-04-25: optimize tokenURI loop
 - 2026-04-26: tweak gas limits in config
 - 2026-04-30: add whitelist merkle verification
+- 2026-04-30: add collection config
